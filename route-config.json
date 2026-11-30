@@ -1,5 +1,1 @@
-{
-  "route_api": "",
-  "precomputed_routes": false,
-  "description": "Set authorized HTTPS OSRM-compatible /route/v1/driving endpoint. Local HTTP only on localhost."
-}
+The syntax of the command is incorrect.

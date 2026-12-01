@@ -186,6 +186,6 @@ window.DONSE_HOTEL = {
   "weatherEnabled": true,
   "weatherDemoEnabled": false,
   "weatherDays": 7,
-  "logoImage": "https://donse.donsegroup.com/storage/media/image/2026/06/0246ed05-4d42-4a5f-b384-dc88a76deca8/original_webp.webp",
+  "logoImage": "assets/donse-logo.png?v=34",
   "menuIsSample": true
 };

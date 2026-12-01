@@ -1,5 +1,4 @@
-/* DONSE V21 — اطلاعات عمومی؛ هیچ کلید API یا اطلاعات رزرو در این فایل نگذارید.
-تصاویر از وب‌سایت رسمی؛ ساعت تحویل/تخلیه از تیک‌هتل، نیازمند تأیید میزبان. مختصات از V20. */
+/* DONSE V22 — menuIsSample=true: illustrative items, not an approved hotel menu. No secrets. */
 window.DONSE_HOTEL = {
   "name": "گیل‌خاتون",
   "latitude": 37.18282,
@@ -67,9 +66,126 @@ window.DONSE_HOTEL = {
   ],
   "officialUrl": "https://donsegroup.com/hotel/gilkhatoon",
   "menuUrl": "",
-  "menuItems": [],
+  "menuItems": [
+    {
+      "category": "پیش‌غذا و چاشنی",
+      "name": "میرزاقاسمی",
+      "description": "بادمجان کبابی، گوجه، سیر و تخم‌مرغ",
+      "price": null
+    },
+    {
+      "category": "پیش‌غذا و چاشنی",
+      "name": "باقلاقاتق",
+      "description": "باقالی، شوید، سیر و تخم‌مرغ",
+      "price": null
+    },
+    {
+      "category": "پیش‌غذا و چاشنی",
+      "name": "زیتون پرورده",
+      "description": "زیتون، گردو و چاشنی انار",
+      "price": null
+    },
+    {
+      "category": "پیش‌غذا و چاشنی",
+      "name": "بورانی بادمجان",
+      "description": "بادمجان و ماست",
+      "price": null
+    },
+    {
+      "category": "غذاهای گیلانی",
+      "name": "کباب ترش",
+      "description": "گوشت مزه‌دارشده با گردو، رب انار و سبزی معطر",
+      "price": null
+    },
+    {
+      "category": "غذاهای گیلانی",
+      "name": "مرغ ترش",
+      "description": "مرغ و سبزی‌های معطر با چاشنی ترش",
+      "price": null
+    },
+    {
+      "category": "غذاهای گیلانی",
+      "name": "اناربیج",
+      "description": "خورش گردو، سبزی و چاشنی انار",
+      "price": null
+    },
+    {
+      "category": "غذاهای گیلانی",
+      "name": "ترشه‌تره",
+      "description": "سبزی‌های معطر، سیر و تخم‌مرغ",
+      "price": null
+    },
+    {
+      "category": "غذاهای گیلانی",
+      "name": "ماهی سفید",
+      "description": "ماهی به سبک گیلانی",
+      "price": null
+    },
+    {
+      "category": "غذاهای گیلانی",
+      "name": "چلوکباب محلی",
+      "description": "کباب همراه برنج",
+      "price": null
+    },
+    {
+      "category": "صبحانه",
+      "name": "صبحانه گیلانی",
+      "description": "نان، پنیر، گردو و چای",
+      "price": null
+    },
+    {
+      "category": "صبحانه",
+      "name": "املت گوجه",
+      "description": "گوجه‌فرنگی و تخم‌مرغ",
+      "price": null
+    },
+    {
+      "category": "صبحانه",
+      "name": "نیمرو",
+      "description": "تخم‌مرغ",
+      "price": null
+    },
+    {
+      "category": "نوشیدنی",
+      "name": "چای گیلان",
+      "description": "چای سیاه",
+      "price": null
+    },
+    {
+      "category": "نوشیدنی",
+      "name": "دمنوش",
+      "description": "دمنوش گیاهی",
+      "price": null
+    },
+    {
+      "category": "نوشیدنی",
+      "name": "دوغ",
+      "description": "نوشیدنی لبنی",
+      "price": null
+    },
+    {
+      "category": "نوشیدنی",
+      "name": "شربت خانگی",
+      "description": "نوشیدنی خنک",
+      "price": null
+    },
+    {
+      "category": "دسر",
+      "name": "رشته‌خشکار",
+      "description": "شیرینی سنتی گیلان",
+      "price": null
+    },
+    {
+      "category": "دسر",
+      "name": "فرنی",
+      "description": "دسر شیر و آرد برنج",
+      "price": null
+    }
+  ],
   "menuUpdated": "",
   "weatherEnabled": true,
-  "weatherDemoEnabled": true,
-  "weatherDays": 7
+  "weatherDemoEnabled": false,
+  "weatherDays": 7,
+  "logoImage": "https://donse.donsegroup.com/storage/media/image/2026/06/0246ed05-4d42-4a5f-b384-dc88a76deca8/original_webp.webp",
+  "menuIsSample": true
 };
